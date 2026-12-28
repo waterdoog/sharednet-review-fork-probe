@@ -3,5 +3,5 @@ export function zoom(level) {
 }
 
 export function pan(degrees) {
-  return degrees % 180;
+  return ((degrees % 360) + 360) % 360;
 }
